@@ -84,6 +84,7 @@ st.write("""
 All data comes from the CDC PLACES 2025 release, which provides model-based estimates 
 of health outcomes for every county in the United States. The estimates are built using 
 the Behavioral Risk Factor Surveillance System (BRFSS) combined with U.S. Census data.
+
 Data source: https://data.cdc.gov/resource/swc5-untb.csv
 The two contextual visualizations above were created by the author using the same dataset.
 """)
